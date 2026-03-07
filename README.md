@@ -16,7 +16,6 @@ Türkiye servislerini kullanarak SMS gönderimi testleri için hazırlanmış bi
 
 Mobilde çalıştırabilmeniz için Termux terminalini sırasıyla bu adımları izliyerek indiriniz .
 
-## Özellikler
 
 *  Play store veya tarayıcı üzerinden Termuxu indirin. 
 *  Termux açıldıktan sonra şu komutu yazarak günceleme yapınız.
@@ -29,7 +28,7 @@ pkg install git
 pkg install python
 pkg install nano
 pkg install wget
-```
+``` 
 * ✅ Kurulum Bitti.
 
 ---
