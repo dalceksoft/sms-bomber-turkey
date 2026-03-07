@@ -33,7 +33,7 @@ pkg install wget
 
 ---
 
-# 📖 Mobilde Kurulum
+# 📖 Mobilde SMS bombası Kurulumu
 
 📱 Projeyi Mobilde indirmek için:
 
