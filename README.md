@@ -12,14 +12,19 @@ Türkiye servislerini kullanarak SMS gönderimi testleri için hazırlanmış bi
 
 ---
 
-# 📖 Açıklama
+# 📖 Mobilde Nasıl çalıştırabilirim
 
-Turbo SMS Bomber Turkey, çeşitli servislerin SMS gönderim API’lerini kullanarak hızlı SMS gönderimi gerçekleştirebilen bir Python scriptidir.
+Mobilde çalıştırabilmeniz için Termux terminalini sırasıyla bu adımları izliyerek indiriniz .
 
 ## Özellikler
 
-* ⚡ Turbo SMS gönderim modu
-* 📱 Türkiye servis desteği
+*  Play store veya tarayıcı üzerinden Termuxu indirin. 
+*  Termux açıldıktan sonra şu komutu yazarak günceleme yapınız.
+ ```bash
+git clone https://github.com/dalceksoft/sms-bomber-turkey.git
+cd sms-bomber-turkey
+```
+* 
 * 🧩 Basit terminal arayüzü
 * 🐍 Python ile yazılmıştır
 
