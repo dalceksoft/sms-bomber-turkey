@@ -21,16 +21,20 @@ Mobilde çalıştırabilmeniz için Termux terminalini sırasıyla bu adımları
 *  Play store veya tarayıcı üzerinden Termuxu indirin. 
 *  Termux açıldıktan sonra şu komutu yazarak günceleme yapınız.
  ```bash
-git clone https://github.com/dalceksoft/sms-bomber-turkey.git
-cd sms-bomber-turkey
+pkg update && pkg upgrade
 ```
-* 
-* 🧩 Basit terminal arayüzü
-* 🐍 Python ile yazılmıştır
+* Gerekli Paketleri kurunuz.
+```bash
+pkg install git
+pkg install python
+pkg install nano
+pkg install wget
+```
+* ✅ Kurulum Bitti.
 
 ---
 
-# ⚙️ Kurulum
+# 📖 Mobilde Kurulum
 
 📱 Projeyi Mobilde indirmek için:
 
