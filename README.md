@@ -27,7 +27,7 @@ Turbo SMS Bomber Turkey, çeşitli servislerin SMS gönderim API’lerini kullan
 
 # ⚙️ Kurulum
 
-Projeyi bilgisayarına indirmek için:
+Projeyi Mobilde indirmek için:
 
 ```bash
 git clone https://github.com/dalceksoft/sms-bomber-turkey.git
